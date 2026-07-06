@@ -41,6 +41,7 @@
     "language": "Language"
   },
   "nav": {
+    "crm": "CRM",
     "dashboard": "Dashboard",
     "users": "Users",
     "projects": "Projects",
@@ -301,5 +302,60 @@
     "newUser": "New user registered",
     "taskCompleted": "Task completed",
     "systemUpdate": "System update available"
+  },
+  "crm": {
+    "dashboard": "CRM Dashboard",
+    "leads": "Leads",
+    "pipeline": "Deals Pipeline",
+    "title": "CRM Dashboard",
+    "overview": "Customer Relationship Management overview and metrics",
+    "leadsList": "Leads List",
+    "allLeads": "All Leads",
+    "pipelineTitle": "Deals Pipeline",
+    "pipelineOverview": "Manage active opportunities and visual stages",
+    "activeDeals": "Active Deals",
+    "addLead": "Add Lead",
+    "editLead": "Edit Lead",
+    "deleteLead": "Delete Lead",
+    "leadDetails": "Lead Details",
+    "totalLeads": "Total Leads",
+    "conversionRate": "Conversion Rate",
+    "pipelineValue": "Pipeline Value",
+    "winRate": "Win Rate",
+    "leadSources": "Lead Sources",
+    "pipelineStages": "Pipeline Stages",
+    "recentActivity": "Recent CRM Activities",
+    "topDeals": "Top Active Deals",
+    "leadName": "Lead Name",
+    "company": "Company",
+    "value": "Deal Value",
+    "source": "Source",
+    "owner": "Owner",
+    "status": "Stage",
+    "email": "Email",
+    "phone": "Phone",
+    "date": "Created Date",
+    "lastActivity": "Last Activity",
+    "confirmDelete": "Are you sure you want to delete this lead?",
+    "leadCreated": "Lead created successfully",
+    "leadUpdated": "Lead updated successfully",
+    "leadDeleted": "Lead deleted successfully",
+    "stages": {
+      "lead": "New Lead",
+      "contacted": "Contacted",
+      "qualified": "Qualified",
+      "proposal": "Proposal Sent",
+      "negotiation": "Negotiation",
+      "won": "Closed Won",
+      "lost": "Closed Lost"
+    },
+    "sources": {
+      "website": "Website",
+      "referral": "Referral",
+      "linkedin": "LinkedIn",
+      "email": "Email Campaign",
+      "cold-call": "Cold Call",
+      "advertisement": "Advertisement"
+    }
   }
 }

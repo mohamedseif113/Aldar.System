@@ -24,7 +24,7 @@ export default function SalesChart({ data }: SalesChartProps) {
   const t = useTranslations("dashboard")
 
   const translateMonth = (month: string) => {
-    return t(month.toLowerCase() as any)
+    return t(month.toLowerCase() as Parameters<typeof t>[0])
   }
 
   const translatedData = data.map((item) => ({

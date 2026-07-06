@@ -5,7 +5,7 @@ import type { User, PaginatedResponse, QueryParams } from "@/types/api.types";
 const mockUsers: User[] = Array.from({ length: 50 }, (_, i) => ({
   id: `user-${i + 1}`,
   name: [
-    "Ahmed Hassan", "Sarah Johnson", "Mohammed Ali", "Emily Chen", "Omar Khalil",
+    "Ahmed Hassan", "Mohamed Seif", "Sarah Johnson", "Mohammed Ali", "Emily Chen", "Omar Khalil",
     "Jessica Brown", "Yusuf Ibrahim", "Maria Garcia", "Khalid Nasser", "Anna Schmidt",
     "Tariq Rahman", "Sophie Martin", "Faisal Ahmed", "Laura Wilson", "Hassan Malik",
     "Emma Davis", "Nabil Farouk", "Olivia Taylor", "Samir Haddad", "Rachel Green",

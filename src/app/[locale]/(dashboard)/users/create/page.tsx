@@ -6,6 +6,8 @@ import UserForm from "@/features/users/components/UserForm"
 import PageHeader from "@/components/shared/PageHeader"
 import { useTranslations } from "next-intl"
 
+import { UserFormData } from "@/features/users/schemas/user.schema"
+
 export default function CreateUserPage() {
   const t = useTranslations("users")
   const queryClient = useQueryClient()
@@ -17,7 +19,7 @@ export default function CreateUserPage() {
     },
   })
 
-  const handleSubmit = async (data: any) => {
+  const handleSubmit = async (data: UserFormData) => {
     await createMutation.mutateAsync(data)
   }
 

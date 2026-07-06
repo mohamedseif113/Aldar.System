@@ -57,7 +57,8 @@ export default function LoginForm() {
 
   const getErrorMessage = (errorKey: string | undefined) => {
     if (!errorKey) return null
-    return valT(errorKey.split(".").pop() as any)
+    const key = (errorKey.split(".").pop() || "") as Parameters<typeof valT>[0]
+    return valT(key)
   }
 
   return (

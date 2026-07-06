@@ -62,7 +62,8 @@ export default function UserForm({ initialData, onSubmit }: UserFormProps) {
 
   const getErrorMessage = (errorKey: string | undefined) => {
     if (!errorKey) return null
-    return valT(errorKey.split(".").pop() as any)
+    const key = (errorKey.split(".").pop() || "") as Parameters<typeof valT>[0]
+    return valT(key)
   }
 
   return (
@@ -140,10 +141,10 @@ export default function UserForm({ initialData, onSubmit }: UserFormProps) {
           </Label>
           <Select
             value={roleValue}
-            onValueChange={(val: any) => setValue("role", val)}
+            onValueChange={(val) => setValue("role", val as "admin" | "manager" | "editor" | "viewer")}
           >
             <SelectTrigger className="h-10">
-              <SelectValue placeholder={t("role")} />
+               <SelectValue placeholder={t("role")} />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="admin">{t("admin")}</SelectItem>
@@ -161,7 +162,7 @@ export default function UserForm({ initialData, onSubmit }: UserFormProps) {
           </Label>
           <Select
             value={statusValue}
-            onValueChange={(val: any) => setValue("status", val)}
+            onValueChange={(val) => setValue("status", val as "active" | "inactive")}
           >
             <SelectTrigger className="h-10">
               <SelectValue placeholder={t("status")} />

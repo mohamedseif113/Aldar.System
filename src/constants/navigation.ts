@@ -7,6 +7,7 @@ import {
   BarChart3,
   Settings,
   UserCircle,
+  Handshake,
   type LucideIcon,
 } from "lucide-react";
 
@@ -37,6 +38,16 @@ export const navigationConfig: NavGroup[] = [
   {
     label: "nav.management",
     items: [
+      {
+        title: "nav.crm",
+        href: "/crm",
+        icon: Handshake,
+        children: [
+          { title: "crm.dashboard", href: "/crm/dashboard" },
+          { title: "crm.leads", href: "/crm/leads" },
+          { title: "crm.pipeline", href: "/crm/pipeline" },
+        ],
+      },
       {
         title: "nav.users",
         href: "/users",

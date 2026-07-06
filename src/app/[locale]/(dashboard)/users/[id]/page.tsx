@@ -8,6 +8,7 @@ import PageHeader from "@/components/shared/PageHeader"
 import LoadingSkeleton from "@/components/shared/LoadingSkeleton"
 import { useTranslations } from "next-intl"
 import { AlertCircle } from "lucide-react"
+import { UserFormData } from "@/features/users/schemas/user.schema"
 
 interface EditUserPageProps {
   params: Promise<{ id: string }>
@@ -24,14 +25,14 @@ export default function EditUserPage({ params }: EditUserPageProps) {
   })
 
   const updateMutation = useMutation({
-    mutationFn: (data: any) => usersService.updateUser(id, data),
+    mutationFn: (data: Partial<UserFormData>) => usersService.updateUser(id, data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["users"] })
       queryClient.invalidateQueries({ queryKey: ["user", id] })
     },
   })
 
-  const handleSubmit = async (data: any) => {
+  const handleSubmit = async (data: UserFormData) => {
     await updateMutation.mutateAsync(data)
   }
 
@@ -54,9 +55,9 @@ export default function EditUserPage({ params }: EditUserPageProps) {
     name: user.name,
     email: user.email,
     phone: user.phone || "",
-    role: user.role as any,
+    role: user.role as UserFormData["role"],
     department: user.department,
-    status: user.status as any,
+    status: user.status as UserFormData["status"],
   }
 
   return (
